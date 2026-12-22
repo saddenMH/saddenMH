@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Sadeen 👋
 
-<!--
-**saddenMH/saddenMH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student
+🏫 Birzeit University
 
-Here are some ideas to get you started:
+## About Me
+- Interested in Software Development.
+- Learning Web Development.
+- Exploring AI and new technologies.
+- Always looking to learn and collaborate.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- C
+- C++
+- Java
+- Python
+- JavaScript
+- HTML & CSS
+- SQL
+
+## Projects
+- Micromouse Project
+- Subset Sum using MIPS Assembly
+- Front-End Development Projects
+
+## Connect with Me
+- LinkedIn: www.linkedin.com/in/sadeen-haddad1
+- Email: sadeenhaddad556@gmail.com
